@@ -1,0 +1,20 @@
+{
+ "format": 1,
+ "latest": "0.2.2",
+ "apk_version": "0.2.1",
+ "apk_url": "https://github.com/ericlamb2790/terra-humana-releases/releases/download/v0.2.1/TerraHumana.apk",
+ "win_url": "https://github.com/ericlamb2790/terra-humana-releases/releases/download/v0.2.2/TerraHumana-Setup.exe",
+ "page": "https://github.com/ericlamb2790/terra-humana-releases/releases/latest",
+ "bases": {
+  "0.2.0": {
+   "version": "0.2.2",
+   "app": true
+  },
+  "0.2.1": {
+   "version": "0.2.2",
+   "file": "p-0.2.1-0.2.2-09012ad8.pck",
+   "size": 193556392,
+   "sha256": "09012ad88d7431b56eb426cca3dc940c7b6a95c6f2d708cde82b00bb6ec064d1"
+  }
+ }
+}
