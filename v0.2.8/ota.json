@@ -1,0 +1,60 @@
+{
+ "format": 1,
+ "latest": "0.2.8",
+ "apk_version": "0.2.6",
+ "apk_url": "https://github.com/ericlamb2790/terra-humana-releases/releases/download/v0.2.6/TerraHumana.apk",
+ "win_url": "https://github.com/ericlamb2790/terra-humana-releases/releases/download/v0.2.6/TerraHumana-Setup.exe",
+ "page": "https://github.com/ericlamb2790/terra-humana-releases/releases/latest",
+ "bases": {
+  "0.2.0": {
+   "version": "0.2.8",
+   "app": true
+  },
+  "0.2.1": {
+   "version": "0.2.8",
+   "app": true
+  },
+  "0.2.5": {
+   "file": "https://github.com/ericlamb2790/terra-humana-releases/releases/download/v0.2.6/p-0.2.5-0.2.6-15355cf7.pck",
+   "sha256": "15355cf7405e4c0f14568310b106036ffa97f9ac670cd2dca22517658c7e1d05",
+   "size": 99831816,
+   "version": "0.2.6"
+  },
+  "0.2.6": {
+   "version": "0.2.8",
+   "file": "p-0.2.6-0.2.8-f4e3ee09.pck",
+   "size": 251439688,
+   "sha256": "f4e3ee09986282ab5b2c16d9b204a85a075721636b26825e978d48726a5844d0"
+  }
+ },
+ "windows": {
+  "latest": "0.2.8",
+  "installer_version": "0.2.6",
+  "bases": {
+   "0.2.3": {
+    "file": "https://github.com/ericlamb2790/terra-humana-releases/releases/download/v0.2.6/w-0.2.3-0.2.6-fd941c9b.pck",
+    "sha256": "fd941c9b9eea25d3688ba41fd2811bacaedc2ba31b324537f69b92d2d4601901",
+    "size": 514460116,
+    "version": "0.2.6"
+   },
+   "0.2.4": {
+    "file": "https://github.com/ericlamb2790/terra-humana-releases/releases/download/v0.2.6/w-0.2.4-0.2.6-80788687.pck",
+    "sha256": "807886872b54662da2867d515d07a9f63f7e8eb96ced64ab22767503694a6463",
+    "size": 517074988,
+    "version": "0.2.6"
+   },
+   "0.2.5": {
+    "file": "https://github.com/ericlamb2790/terra-humana-releases/releases/download/v0.2.6/w-0.2.5-0.2.6-15355cf7.pck",
+    "sha256": "15355cf7405e4c0f14568310b106036ffa97f9ac670cd2dca22517658c7e1d05",
+    "size": 99831816,
+    "version": "0.2.6"
+   },
+   "0.2.6": {
+    "version": "0.2.8",
+    "file": "w-0.2.6-0.2.8-f4e3ee09.pck",
+    "size": 251439688,
+    "sha256": "f4e3ee09986282ab5b2c16d9b204a85a075721636b26825e978d48726a5844d0"
+   }
+  }
+ }
+}
